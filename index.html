@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>каталог гірських вершин</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>каталог гірських вершин</h1>
+        <p>відкрий для себе найвищі вершини світу</p>
+    </header>
+
+    <main>
+
+        <section class="controls">
+
+            <div class="control">
+                <label for="continentFilter">частина світу</label>
+                <select id="continentFilter">
+                    <option value="all">усі частини світу</option>
+                    <option value="Європа">Європа</option>
+                    <option value="Азія">Азія</option>
+                    <option value="Африка">Африка</option>
+                    <option value="Північна Америка">Північна Америка</option>
+                    <option value="Південна Америка">Південна Америка</option>
+                </select>
+            </div>
+
+            <div class="control">
+                <label for="sortSelect">сортування за висотою</label>
+                <select id="sortSelect">
+                    <option value="default">за замовчуванням</option>
+                    <option value="asc">за зростанням</option>
+                    <option value="desc">за спаданням</option>
+                </select>
+            </div>
+
+        </section>
+
+        <section>
+            <div id="peaksContainer" class="peaks-container"></div>
+            <div id="pagination" class="pagination"></div>
+        </section>
+
+        <section class="chart-section">
+            <h2>висота вершин на поточній сторінці</h2>
+            <div class="chart-container">
+                <canvas id="peaksChart"></canvas>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>каталог гірських вершин</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
